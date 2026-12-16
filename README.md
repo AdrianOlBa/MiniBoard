@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/c614d523-826e-4db3-9b6c-180057d69155
-
 # MiniBoard
 
 MiniBoard es una aplicación web tipo Kanban para gestionar tareas, proyectos y trabajo colaborativo en tiempo real.
@@ -74,11 +70,10 @@ Esto permite que una acción como mover una tarjeta o editar un título se refle
 El usuario puede crear una cuenta y luego iniciar sesión usando correo y contraseña. El backend valida las credenciales y genera un token JWT si la autenticación es correcta.
 
 
-https://github.com/user-attachments/assets/65456df9-8d81-4080-9112-1a2d75ca9440
 
 
+https://github.com/user-attachments/assets/0cf6af10-fb1f-47d1-966d-7403d1ef166a
 
-https://github.com/user-attachments/assets/45eccbf5-167b-4db3-aa80-e547829d90bf
 
 
 ### Home de tableros
@@ -91,7 +86,10 @@ La home principal muestra los tableros disponibles para el usuario. Desde aquí 
 - consultar invitaciones pendientes.
 
 
-https://github.com/user-attachments/assets/c019e2d5-0083-4cab-8a46-31273a6f60a5
+
+
+https://github.com/user-attachments/assets/191b4b8e-f3a3-47a3-84fe-8078c2b98926
+
 
 
 ### Gestión de columnas
@@ -117,11 +115,11 @@ Las tarjetas representan las tareas. Se pueden:
 
 
 
-https://github.com/user-attachments/assets/5ff2a8ba-ceac-4452-a09b-abcd55ffa919
 
 
+https://github.com/user-attachments/assets/7d177bb6-c218-4e17-8ae9-a93c487425be
 
-https://github.com/user-attachments/assets/778d3d6a-7142-4a8c-b36a-fbecfd0db371
+https://github.com/user-attachments/assets/e20e0bef-eee7-4265-986f-38a30d1662e8
 
 
 
@@ -137,25 +135,11 @@ Los usuarios pueden invitar a otros miembros a un tablero. La invitación se ges
 
 
 
-https://github.com/user-attachments/assets/120916c8-1b55-49bf-8e83-45247fda781c
+https://github.com/user-attachments/assets/11f03336-d42d-4b3d-acb0-d10bd2ad6510
+
+https://github.com/user-attachments/assets/b89dc6a4-bdff-4b42-bc28-36e86f2a3772
 
 
-https://github.com/user-attachments/assets/6dec600f-63d4-4806-8ab5-a024ace3c597
-
-
-https://github.com/user-attachments/assets/38435488-14b8-4047-a9eb-d94783a8c9bb
-
-
-
-https://github.com/user-attachments/assets/fef0ac31-0cf7-4eb7-8441-d125d8d86df5
-
-
-
-https://github.com/user-attachments/assets/03b15a08-f86d-4929-9d4f-4d401a701917
-
-
-
-https://github.com/user-attachments/assets/6d1750a9-2eed-4d4a-8b8f-fd1352218dee
 
 
 
