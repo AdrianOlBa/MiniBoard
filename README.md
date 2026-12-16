@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/c614d523-826e-4db3-9b6c-180057d69155
+
 # MiniBoard
 
 MiniBoard es una aplicación web tipo Kanban para gestionar tareas, proyectos y trabajo colaborativo en tiempo real.
@@ -69,6 +73,14 @@ Esto permite que una acción como mover una tarjeta o editar un título se refle
 ### Registro e inicio de sesión
 El usuario puede crear una cuenta y luego iniciar sesión usando correo y contraseña. El backend valida las credenciales y genera un token JWT si la autenticación es correcta.
 
+
+https://github.com/user-attachments/assets/65456df9-8d81-4080-9112-1a2d75ca9440
+
+
+
+https://github.com/user-attachments/assets/45eccbf5-167b-4db3-aa80-e547829d90bf
+
+
 ### Home de tableros
 La home principal muestra los tableros disponibles para el usuario. Desde aquí se puede:
 
@@ -77,6 +89,10 @@ La home principal muestra los tableros disponibles para el usuario. Desde aquí 
 - marcar tableros como favoritos,
 - eliminar tableros,
 - consultar invitaciones pendientes.
+
+
+https://github.com/user-attachments/assets/c019e2d5-0083-4cab-8a46-31273a6f60a5
+
 
 ### Gestión de columnas
 Dentro del tablero, el usuario puede:
@@ -97,8 +113,51 @@ Las tarjetas representan las tareas. Se pueden:
 - eliminar tarjetas,
 - reordenarlas dentro de una columna.
 
+
+
+
+
+https://github.com/user-attachments/assets/5ff2a8ba-ceac-4452-a09b-abcd55ffa919
+
+
+
+https://github.com/user-attachments/assets/778d3d6a-7142-4a8c-b36a-fbecfd0db371
+
+
+
+
+
+
+
 ### Invitaciones y colaboración
 Los usuarios pueden invitar a otros miembros a un tablero. La invitación se gestiona desde la aplicación y puede aceptarse o rechazarse. Esto permite crear un entorno colaborativo con varios participantes.
+
+
+
+
+
+
+https://github.com/user-attachments/assets/120916c8-1b55-49bf-8e83-45247fda781c
+
+
+https://github.com/user-attachments/assets/6dec600f-63d4-4806-8ab5-a024ace3c597
+
+
+https://github.com/user-attachments/assets/38435488-14b8-4047-a9eb-d94783a8c9bb
+
+
+
+https://github.com/user-attachments/assets/fef0ac31-0cf7-4eb7-8441-d125d8d86df5
+
+
+
+https://github.com/user-attachments/assets/03b15a08-f86d-4929-9d4f-4d401a701917
+
+
+
+https://github.com/user-attachments/assets/6d1750a9-2eed-4d4a-8b8f-fd1352218dee
+
+
 
 ### Vista colaborativa en tiempo real
 Los cambios en el tablero se reflejan inmediatamente en todos los clientes conectados. Si un usuario cambia el contenido de un tablero, otros usuarios pueden verlo sin tener que refrescar la pantalla.
